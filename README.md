@@ -38,9 +38,6 @@ Aplicação web full-stack desenvolvida para ajudar investidores brasileiros a o
   <a href="https://www.linkedin.com/in/lucas-xavier-tech/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://cryptoir-7ca2c.web.app" target="_blank">
-    <img src="https://img.shields.io/badge/CryptoIR-820AD1?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
 </p>
 
 
