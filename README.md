@@ -4,16 +4,7 @@ Sou estudante de **Ciência da Computação** na Universidade Cruzeiro do Sul (U
 
 ---
 
-### 🚀 Projeto em Destaque
 
-**[CryptoIR — Organização e Declaração de IRPF para Criptomoedas](https://cryptoir-7ca2c.web.app)**  
-Aplicação web full-stack desenvolvida para ajudar investidores brasileiros a organizar operações e apurar Imposto de Renda de criptoativos (Brasil e Exterior).
-- Autenticação e banco de dados em nuvem (**Firebase Auth + Firestore**)
-- Leitura automática de extratos em PDF (**PDF.js**) com validação anti-duplicidade
-- Cálculo de **Preço Médio Ponderado** separado por origem (Brasil vs. Exterior)
-- Assistente de **IA integrado** com cotações ao vivo (CoinGecko API) e suporte à Google Gemini API
-
-🔗 [Acessar o sistema no ar](https://cryptoir-7ca2c.web.app)
 
 ---
 
