@@ -1,6 +1,8 @@
 # Olá! Eu sou o Lucas Xavier 👋
 
-Sou estudante de **Ciência da Computação** na Universidade Cruzeiro do Sul (UNICSUL), curioso e dedicado a aprender continuamente e construir soluções práticas para problemas reais com tecnologia e Inteligência Artificial.
+Sou estudante de Ciência da Computação na Universidade Cruzeiro do Sul (UNICSUL), focado em criar soluções práticas com tecnologia e Inteligência Artificial.
+
+Uso este perfil para compartilhar meus projetos, registrar minha evolução e aplicar melhorias contínuas a cada novo desafio da minha trajetória na área de tecnologia.
 
 ---
 
